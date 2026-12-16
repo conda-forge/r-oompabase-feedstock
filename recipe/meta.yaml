@@ -3,7 +3,7 @@
 
 package:
   name: r-oompabase
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 615921754cb186928d2aa072a72114fb6c8826c51500d077cc8338188897462b
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
